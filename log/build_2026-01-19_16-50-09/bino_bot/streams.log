@@ -1,0 +1,33 @@
+[2.068s] Invoking command in '/home/bino/rviz2_ws/src/bino_bot': PYTHONPATH=/home/bino/rviz2_ws/build/bino_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bino_bot build --build-base /home/bino/rviz2_ws/build/bino_bot/build install --record /home/bino/rviz2_ws/build/bino_bot/install.log --single-version-externally-managed install_data
+[2.484s] running egg_info
+[2.485s] creating ../../build/bino_bot/bino_bot.egg-info
+[2.485s] writing ../../build/bino_bot/bino_bot.egg-info/PKG-INFO
+[2.486s] writing dependency_links to ../../build/bino_bot/bino_bot.egg-info/dependency_links.txt
+[2.486s] writing entry points to ../../build/bino_bot/bino_bot.egg-info/entry_points.txt
+[2.486s] writing requirements to ../../build/bino_bot/bino_bot.egg-info/requires.txt
+[2.487s] writing top-level names to ../../build/bino_bot/bino_bot.egg-info/top_level.txt
+[2.487s] writing manifest file '../../build/bino_bot/bino_bot.egg-info/SOURCES.txt'
+[2.492s] reading manifest file '../../build/bino_bot/bino_bot.egg-info/SOURCES.txt'
+[2.497s] writing manifest file '../../build/bino_bot/bino_bot.egg-info/SOURCES.txt'
+[2.497s] running build
+[2.497s] running build_py
+[2.497s] creating /home/bino/rviz2_ws/build/bino_bot/build
+[2.497s] creating /home/bino/rviz2_ws/build/bino_bot/build/lib
+[2.497s] creating /home/bino/rviz2_ws/build/bino_bot/build/lib/bino_bot
+[2.497s] copying bino_bot/__init__.py -> /home/bino/rviz2_ws/build/bino_bot/build/lib/bino_bot
+[2.497s] running install
+[2.497s] running install_lib
+[2.498s] creating /home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages/bino_bot
+[2.498s] copying /home/bino/rviz2_ws/build/bino_bot/build/lib/bino_bot/__init__.py -> /home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages/bino_bot
+[2.498s] byte-compiling /home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages/bino_bot/__init__.py to __init__.cpython-310.pyc
+[2.498s] running install_data
+[2.498s] creating /home/bino/rviz2_ws/install/bino_bot/share/ament_index
+[2.498s] creating /home/bino/rviz2_ws/install/bino_bot/share/ament_index/resource_index
+[2.498s] creating /home/bino/rviz2_ws/install/bino_bot/share/ament_index/resource_index/packages
+[2.498s] copying resource/bino_bot -> /home/bino/rviz2_ws/install/bino_bot/share/ament_index/resource_index/packages
+[2.498s] copying package.xml -> /home/bino/rviz2_ws/install/bino_bot/share/bino_bot
+[2.499s] running install_egg_info
+[2.502s] Copying ../../build/bino_bot/bino_bot.egg-info to /home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages/bino_bot-0.0.0-py3.10.egg-info
+[2.503s] running install_scripts
+[2.539s] writing list of installed files to '/home/bino/rviz2_ws/build/bino_bot/install.log'
+[2.967s] Invoked command in '/home/bino/rviz2_ws/src/bino_bot' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/bino_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/bino_bot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bino_bot build --build-base /home/bino/rviz2_ws/build/bino_bot/build install --record /home/bino/rviz2_ws/build/bino_bot/install.log --single-version-externally-managed install_data

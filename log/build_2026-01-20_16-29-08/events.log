@@ -1,0 +1,207 @@
+[0.000000] (-) TimerEvent: {}
+[0.001669] (rover_description) JobQueued: {'identifier': 'rover_description', 'dependencies': OrderedDict()}
+[0.001762] (urdfbot_description) JobQueued: {'identifier': 'urdfbot_description', 'dependencies': OrderedDict()}
+[0.001801] (xacro_description) JobQueued: {'identifier': 'xacro_description', 'dependencies': OrderedDict()}
+[0.001822] (xacro_macro_description) JobQueued: {'identifier': 'xacro_macro_description', 'dependencies': OrderedDict()}
+[0.001843] (rover_description) JobStarted: {'identifier': 'rover_description'}
+[0.052905] (urdfbot_description) JobStarted: {'identifier': 'urdfbot_description'}
+[0.112813] (-) TimerEvent: {}
+[0.216548] (-) TimerEvent: {}
+[0.318915] (-) TimerEvent: {}
+[0.420039] (-) TimerEvent: {}
+[0.520896] (-) TimerEvent: {}
+[0.624113] (-) TimerEvent: {}
+[0.725195] (-) TimerEvent: {}
+[0.828500] (-) TimerEvent: {}
+[0.933011] (-) TimerEvent: {}
+[1.033462] (-) TimerEvent: {}
+[1.133843] (-) TimerEvent: {}
+[1.235558] (-) TimerEvent: {}
+[1.339688] (-) TimerEvent: {}
+[1.448299] (-) TimerEvent: {}
+[1.548923] (-) TimerEvent: {}
+[1.649568] (-) TimerEvent: {}
+[1.760010] (-) TimerEvent: {}
+[1.868511] (-) TimerEvent: {}
+[1.974216] (-) TimerEvent: {}
+[2.079057] (-) TimerEvent: {}
+[2.180511] (-) TimerEvent: {}
+[2.283133] (-) TimerEvent: {}
+[2.392415] (-) TimerEvent: {}
+[2.496595] (-) TimerEvent: {}
+[2.600967] (-) TimerEvent: {}
+[2.708425] (-) TimerEvent: {}
+[2.810731] (-) TimerEvent: {}
+[2.912140] (-) TimerEvent: {}
+[3.019896] (-) TimerEvent: {}
+[3.121066] (-) TimerEvent: {}
+[3.227883] (-) TimerEvent: {}
+[3.328647] (-) TimerEvent: {}
+[3.429962] (-) TimerEvent: {}
+[3.530875] (-) TimerEvent: {}
+[3.631598] (-) TimerEvent: {}
+[3.733546] (-) TimerEvent: {}
+[3.839920] (-) TimerEvent: {}
+[3.942746] (-) TimerEvent: {}
+[4.043872] (-) TimerEvent: {}
+[4.145646] (-) TimerEvent: {}
+[4.247689] (-) TimerEvent: {}
+[4.353095] (-) TimerEvent: {}
+[4.382649] (rover_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/rover_description', 'build', '--build-base', '/home/bino/rviz2_ws/build/rover_description/build', 'install', '--record', '/home/bino/rviz2_ws/build/rover_description/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bino/rviz2_ws/src/rover_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'bino', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/bino', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '7176', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bino', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'bino', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/bino-VirtualBox:@/tmp/.ICE-unix/2711,unix/bino-VirtualBox:/tmp/.ICE-unix/2711', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/fecfecbc_c50c_421f_a5b9_a0c8b1056ada', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R0BEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.122', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/bino/rviz2_ws/build/rover_description', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bino/rviz2_ws/build/rover_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[4.413228] (urdfbot_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/urdfbot_description', 'build', '--build-base', '/home/bino/rviz2_ws/build/urdfbot_description/build', 'install', '--record', '/home/bino/rviz2_ws/build/urdfbot_description/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bino/rviz2_ws/src/urdfbot_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'bino', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/bino', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '7176', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bino', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'bino', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/bino-VirtualBox:@/tmp/.ICE-unix/2711,unix/bino-VirtualBox:/tmp/.ICE-unix/2711', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/fecfecbc_c50c_421f_a5b9_a0c8b1056ada', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R0BEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.122', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/bino/rviz2_ws/build/urdfbot_description', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bino/rviz2_ws/build/urdfbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[4.459530] (-) TimerEvent: {}
+[4.561909] (-) TimerEvent: {}
+[4.665100] (-) TimerEvent: {}
+[4.767409] (-) TimerEvent: {}
+[4.871627] (-) TimerEvent: {}
+[4.974648] (-) TimerEvent: {}
+[5.075099] (-) TimerEvent: {}
+[5.180756] (-) TimerEvent: {}
+[5.290641] (-) TimerEvent: {}
+[5.396224] (-) TimerEvent: {}
+[5.497444] (-) TimerEvent: {}
+[5.599680] (-) TimerEvent: {}
+[5.700156] (-) TimerEvent: {}
+[5.785670] (rover_description) StdoutLine: {'line': b'running egg_info\n'}
+[5.792850] (rover_description) StdoutLine: {'line': b'writing ../../build/rover_description/rover_description.egg-info/PKG-INFO\n'}
+[5.795778] (rover_description) StdoutLine: {'line': b'writing dependency_links to ../../build/rover_description/rover_description.egg-info/dependency_links.txt\n'}
+[5.795969] (rover_description) StdoutLine: {'line': b'writing entry points to ../../build/rover_description/rover_description.egg-info/entry_points.txt\n'}
+[5.796042] (rover_description) StdoutLine: {'line': b'writing requirements to ../../build/rover_description/rover_description.egg-info/requires.txt\n'}
+[5.796102] (rover_description) StdoutLine: {'line': b'writing top-level names to ../../build/rover_description/rover_description.egg-info/top_level.txt\n'}
+[5.805498] (rover_description) StdoutLine: {'line': b"reading manifest file '../../build/rover_description/rover_description.egg-info/SOURCES.txt'\n"}
+[5.805932] (-) TimerEvent: {}
+[5.809463] (rover_description) StdoutLine: {'line': b"writing manifest file '../../build/rover_description/rover_description.egg-info/SOURCES.txt'\n"}
+[5.819717] (rover_description) StdoutLine: {'line': b'running build\n'}
+[5.819993] (rover_description) StdoutLine: {'line': b'running build_py\n'}
+[5.820125] (rover_description) StdoutLine: {'line': b'running install\n'}
+[5.824662] (rover_description) StdoutLine: {'line': b'running install_lib\n'}
+[5.824773] (rover_description) StdoutLine: {'line': b'running install_data\n'}
+[5.826362] (rover_description) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.833572] (rover_description) StdoutLine: {'line': b"removing '/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages/rover_description-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.833998] (rover_description) StdoutLine: {'line': b'Copying ../../build/rover_description/rover_description.egg-info to /home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages/rover_description-0.0.0-py3.10.egg-info\n'}
+[5.846636] (rover_description) StdoutLine: {'line': b'running install_scripts\n'}
+[5.864133] (urdfbot_description) StdoutLine: {'line': b'running egg_info\n'}
+[5.864441] (urdfbot_description) StdoutLine: {'line': b'writing ../../build/urdfbot_description/urdfbot_description.egg-info/PKG-INFO\n'}
+[5.864524] (urdfbot_description) StdoutLine: {'line': b'writing dependency_links to ../../build/urdfbot_description/urdfbot_description.egg-info/dependency_links.txt\n'}
+[5.864591] (urdfbot_description) StdoutLine: {'line': b'writing entry points to ../../build/urdfbot_description/urdfbot_description.egg-info/entry_points.txt\n'}
+[5.864654] (urdfbot_description) StdoutLine: {'line': b'writing requirements to ../../build/urdfbot_description/urdfbot_description.egg-info/requires.txt\n'}
+[5.864858] (urdfbot_description) StdoutLine: {'line': b'writing top-level names to ../../build/urdfbot_description/urdfbot_description.egg-info/top_level.txt\n'}
+[5.883574] (urdfbot_description) StdoutLine: {'line': b"reading manifest file '../../build/urdfbot_description/urdfbot_description.egg-info/SOURCES.txt'\n"}
+[5.883943] (urdfbot_description) StdoutLine: {'line': b"writing manifest file '../../build/urdfbot_description/urdfbot_description.egg-info/SOURCES.txt'\n"}
+[5.884106] (urdfbot_description) StdoutLine: {'line': b'running build\n'}
+[5.884222] (urdfbot_description) StdoutLine: {'line': b'running build_py\n'}
+[5.892033] (urdfbot_description) StdoutLine: {'line': b'running install\n'}
+[5.892360] (urdfbot_description) StdoutLine: {'line': b'running install_lib\n'}
+[5.907539] (urdfbot_description) StdoutLine: {'line': b'running install_data\n'}
+[5.907824] (-) TimerEvent: {}
+[5.908616] (urdfbot_description) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.936917] (urdfbot_description) StdoutLine: {'line': b"removing '/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages/urdfbot_description-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.937335] (urdfbot_description) StdoutLine: {'line': b'Copying ../../build/urdfbot_description/urdfbot_description.egg-info to /home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages/urdfbot_description-0.0.0-py3.10.egg-info\n'}
+[5.937502] (urdfbot_description) StdoutLine: {'line': b'running install_scripts\n'}
+[5.987441] (rover_description) StdoutLine: {'line': b"writing list of installed files to '/home/bino/rviz2_ws/build/rover_description/install.log'\n"}
+[6.009856] (-) TimerEvent: {}
+[6.018496] (urdfbot_description) StdoutLine: {'line': b"writing list of installed files to '/home/bino/rviz2_ws/build/urdfbot_description/install.log'\n"}
+[6.110057] (-) TimerEvent: {}
+[6.128299] (urdfbot_description) CommandEnded: {'returncode': 0}
+[6.210265] (-) TimerEvent: {}
+[6.218245] (urdfbot_description) JobEnded: {'identifier': 'urdfbot_description', 'rc': 0}
+[6.219364] (xacro_description) JobStarted: {'identifier': 'xacro_description'}
+[6.242926] (rover_description) CommandEnded: {'returncode': 0}
+[6.268684] (rover_description) JobEnded: {'identifier': 'rover_description', 'rc': 0}
+[6.270079] (xacro_macro_description) JobStarted: {'identifier': 'xacro_macro_description'}
+[6.310497] (-) TimerEvent: {}
+[6.411720] (-) TimerEvent: {}
+[6.513647] (-) TimerEvent: {}
+[6.619461] (-) TimerEvent: {}
+[6.720329] (-) TimerEvent: {}
+[6.824131] (-) TimerEvent: {}
+[6.925184] (-) TimerEvent: {}
+[7.028516] (-) TimerEvent: {}
+[7.129100] (-) TimerEvent: {}
+[7.230211] (-) TimerEvent: {}
+[7.333816] (-) TimerEvent: {}
+[7.434446] (-) TimerEvent: {}
+[7.537280] (-) TimerEvent: {}
+[7.637788] (-) TimerEvent: {}
+[7.740262] (-) TimerEvent: {}
+[7.842988] (-) TimerEvent: {}
+[7.943817] (-) TimerEvent: {}
+[8.050954] (-) TimerEvent: {}
+[8.156878] (-) TimerEvent: {}
+[8.257321] (-) TimerEvent: {}
+[8.357705] (-) TimerEvent: {}
+[8.458838] (-) TimerEvent: {}
+[8.559924] (-) TimerEvent: {}
+[8.660448] (-) TimerEvent: {}
+[8.764548] (-) TimerEvent: {}
+[8.868235] (-) TimerEvent: {}
+[8.969207] (-) TimerEvent: {}
+[9.073527] (-) TimerEvent: {}
+[9.177174] (-) TimerEvent: {}
+[9.280553] (-) TimerEvent: {}
+[9.382705] (-) TimerEvent: {}
+[9.483768] (-) TimerEvent: {}
+[9.587006] (-) TimerEvent: {}
+[9.692384] (-) TimerEvent: {}
+[9.796449] (-) TimerEvent: {}
+[9.898969] (-) TimerEvent: {}
+[10.003550] (-) TimerEvent: {}
+[10.076100] (xacro_macro_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/xacro_macro_description', 'build', '--build-base', '/home/bino/rviz2_ws/build/xacro_macro_description/build', 'install', '--record', '/home/bino/rviz2_ws/build/xacro_macro_description/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bino/rviz2_ws/src/xacro_macro_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'bino', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/bino', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '7176', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bino', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'bino', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/bino-VirtualBox:@/tmp/.ICE-unix/2711,unix/bino-VirtualBox:/tmp/.ICE-unix/2711', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/fecfecbc_c50c_421f_a5b9_a0c8b1056ada', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R0BEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.122', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/bino/rviz2_ws/build/xacro_macro_description', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bino/rviz2_ws/build/xacro_macro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[10.108834] (-) TimerEvent: {}
+[10.188055] (xacro_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/xacro_description', 'build', '--build-base', '/home/bino/rviz2_ws/build/xacro_description/build', 'install', '--record', '/home/bino/rviz2_ws/build/xacro_description/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bino/rviz2_ws/src/xacro_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'bino', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/bino', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '7176', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bino', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'bino', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/bino-VirtualBox:@/tmp/.ICE-unix/2711,unix/bino-VirtualBox:/tmp/.ICE-unix/2711', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/fecfecbc_c50c_421f_a5b9_a0c8b1056ada', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R0BEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.122', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/bino/rviz2_ws/build/xacro_description', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[10.215313] (-) TimerEvent: {}
+[10.315966] (-) TimerEvent: {}
+[10.416531] (-) TimerEvent: {}
+[10.518168] (-) TimerEvent: {}
+[10.619913] (-) TimerEvent: {}
+[10.722559] (-) TimerEvent: {}
+[10.826688] (-) TimerEvent: {}
+[10.936455] (-) TimerEvent: {}
+[11.037852] (-) TimerEvent: {}
+[11.132449] (xacro_macro_description) StdoutLine: {'line': b'running egg_info\n'}
+[11.136198] (xacro_macro_description) StdoutLine: {'line': b'writing ../../build/xacro_macro_description/xacro_macro_description.egg-info/PKG-INFO\n'}
+[11.136635] (xacro_macro_description) StdoutLine: {'line': b'writing dependency_links to ../../build/xacro_macro_description/xacro_macro_description.egg-info/dependency_links.txt\n'}
+[11.136788] (xacro_macro_description) StdoutLine: {'line': b'writing entry points to ../../build/xacro_macro_description/xacro_macro_description.egg-info/entry_points.txt\n'}
+[11.136917] (xacro_macro_description) StdoutLine: {'line': b'writing requirements to ../../build/xacro_macro_description/xacro_macro_description.egg-info/requires.txt\n'}
+[11.137237] (xacro_macro_description) StdoutLine: {'line': b'writing top-level names to ../../build/xacro_macro_description/xacro_macro_description.egg-info/top_level.txt\n'}
+[11.138042] (-) TimerEvent: {}
+[11.150100] (xacro_macro_description) StdoutLine: {'line': b"reading manifest file '../../build/xacro_macro_description/xacro_macro_description.egg-info/SOURCES.txt'\n"}
+[11.150367] (xacro_macro_description) StdoutLine: {'line': b"writing manifest file '../../build/xacro_macro_description/xacro_macro_description.egg-info/SOURCES.txt'\n"}
+[11.150595] (xacro_macro_description) StdoutLine: {'line': b'running build\n'}
+[11.150735] (xacro_macro_description) StdoutLine: {'line': b'running build_py\n'}
+[11.150850] (xacro_macro_description) StdoutLine: {'line': b'running install\n'}
+[11.150929] (xacro_macro_description) StdoutLine: {'line': b'running install_lib\n'}
+[11.152706] (xacro_macro_description) StdoutLine: {'line': b'running install_data\n'}
+[11.154445] (xacro_macro_description) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.157290] (xacro_macro_description) StdoutLine: {'line': b"removing '/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages/xacro_macro_description-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[11.159589] (xacro_macro_description) StdoutLine: {'line': b'Copying ../../build/xacro_macro_description/xacro_macro_description.egg-info to /home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages/xacro_macro_description-0.0.0-py3.10.egg-info\n'}
+[11.160583] (xacro_macro_description) StdoutLine: {'line': b'running install_scripts\n'}
+[11.243777] (-) TimerEvent: {}
+[11.249458] (xacro_macro_description) StdoutLine: {'line': b"writing list of installed files to '/home/bino/rviz2_ws/build/xacro_macro_description/install.log'\n"}
+[11.344372] (-) TimerEvent: {}
+[11.361740] (xacro_macro_description) CommandEnded: {'returncode': 0}
+[11.414872] (xacro_macro_description) JobEnded: {'identifier': 'xacro_macro_description', 'rc': 0}
+[11.451686] (-) TimerEvent: {}
+[11.485652] (xacro_description) StdoutLine: {'line': b'running egg_info\n'}
+[11.485935] (xacro_description) StdoutLine: {'line': b'writing ../../build/xacro_description/xacro_description.egg-info/PKG-INFO\n'}
+[11.493082] (xacro_description) StdoutLine: {'line': b'writing dependency_links to ../../build/xacro_description/xacro_description.egg-info/dependency_links.txt\n'}
+[11.498600] (xacro_description) StdoutLine: {'line': b'writing entry points to ../../build/xacro_description/xacro_description.egg-info/entry_points.txt\n'}
+[11.498885] (xacro_description) StdoutLine: {'line': b'writing requirements to ../../build/xacro_description/xacro_description.egg-info/requires.txt\n'}
+[11.499000] (xacro_description) StdoutLine: {'line': b'writing top-level names to ../../build/xacro_description/xacro_description.egg-info/top_level.txt\n'}
+[11.503651] (xacro_description) StdoutLine: {'line': b"reading manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'\n"}
+[11.514615] (xacro_description) StdoutLine: {'line': b"writing manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'\n"}
+[11.514937] (xacro_description) StdoutLine: {'line': b'running build\n'}
+[11.515087] (xacro_description) StdoutLine: {'line': b'running build_py\n'}
+[11.515215] (xacro_description) StdoutLine: {'line': b'running install\n'}
+[11.515344] (xacro_description) StdoutLine: {'line': b'running install_lib\n'}
+[11.522785] (xacro_description) StdoutLine: {'line': b'running install_data\n'}
+[11.523078] (xacro_description) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.533066] (xacro_description) StdoutLine: {'line': b"removing '/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[11.536005] (xacro_description) StdoutLine: {'line': b'Copying ../../build/xacro_description/xacro_description.egg-info to /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description-0.0.0-py3.10.egg-info\n'}
+[11.544967] (xacro_description) StdoutLine: {'line': b'running install_scripts\n'}
+[11.555249] (-) TimerEvent: {}
+[11.634620] (xacro_description) StdoutLine: {'line': b"writing list of installed files to '/home/bino/rviz2_ws/build/xacro_description/install.log'\n"}
+[11.655221] (-) TimerEvent: {}
+[11.715036] (xacro_description) CommandEnded: {'returncode': 0}
+[11.748779] (xacro_description) JobEnded: {'identifier': 'xacro_description', 'rc': 0}
+[11.756141] (-) EventReactorShutdown: {}

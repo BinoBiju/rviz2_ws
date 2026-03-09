@@ -1,0 +1,20 @@
+[2.981s] Invoking command in '/home/bino/rviz2_ws/src/xacro_macro_description': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_macro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_macro_description build --build-base /home/bino/rviz2_ws/build/xacro_macro_description/build install --record /home/bino/rviz2_ws/build/xacro_macro_description/install.log --single-version-externally-managed install_data
+[3.664s] running egg_info
+[3.664s] writing ../../build/xacro_macro_description/xacro_macro_description.egg-info/PKG-INFO
+[3.666s] writing dependency_links to ../../build/xacro_macro_description/xacro_macro_description.egg-info/dependency_links.txt
+[3.672s] writing entry points to ../../build/xacro_macro_description/xacro_macro_description.egg-info/entry_points.txt
+[3.674s] writing requirements to ../../build/xacro_macro_description/xacro_macro_description.egg-info/requires.txt
+[3.676s] writing top-level names to ../../build/xacro_macro_description/xacro_macro_description.egg-info/top_level.txt
+[3.681s] reading manifest file '../../build/xacro_macro_description/xacro_macro_description.egg-info/SOURCES.txt'
+[3.686s] writing manifest file '../../build/xacro_macro_description/xacro_macro_description.egg-info/SOURCES.txt'
+[3.686s] running build
+[3.686s] running build_py
+[3.692s] running install
+[3.693s] running install_lib
+[3.697s] running install_data
+[3.708s] running install_egg_info
+[3.710s] removing '/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages/xacro_macro_description-0.0.0-py3.10.egg-info' (and everything under it)
+[3.710s] Copying ../../build/xacro_macro_description/xacro_macro_description.egg-info to /home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages/xacro_macro_description-0.0.0-py3.10.egg-info
+[3.714s] running install_scripts
+[3.757s] writing list of installed files to '/home/bino/rviz2_ws/build/xacro_macro_description/install.log'
+[3.832s] Invoked command in '/home/bino/rviz2_ws/src/xacro_macro_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_macro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_macro_description build --build-base /home/bino/rviz2_ws/build/xacro_macro_description/build install --record /home/bino/rviz2_ws/build/xacro_macro_description/install.log --single-version-externally-managed install_data

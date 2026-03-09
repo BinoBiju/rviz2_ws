@@ -1,0 +1,277 @@
+[0.178s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.178s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b60c2563a90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b60c25634c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b60c25634c0>>, mixin_verb=('build',))
+[0.387s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.388s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.388s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.388s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.388s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.388s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.388s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/bino/rviz2_ws'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.388s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extensions ['ignore', 'ignore_ament_install']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extension 'ignore'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extension 'ignore_ament_install'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extensions ['colcon_pkg']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extension 'colcon_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extensions ['colcon_meta']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extension 'colcon_meta'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extensions ['ros']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_description) by extension 'ros'
+[0.421s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rover_description' with type 'ros.ament_python' and name 'rover_description'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extension 'ignore_ament_install'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extensions ['colcon_pkg']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extension 'colcon_pkg'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extensions ['colcon_meta']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extension 'colcon_meta'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extensions ['ros']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(src/urdfbot_description) by extension 'ros'
+[0.423s] DEBUG:colcon.colcon_core.package_identification:Package 'src/urdfbot_description' with type 'ros.ament_python' and name 'urdfbot_description'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extensions ['ignore', 'ignore_ament_install']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extension 'ignore'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_description) by extension 'ros'
+[0.425s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xacro_description' with type 'ros.ament_python' and name 'xacro_description'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extensions ['ignore', 'ignore_ament_install']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extension 'ignore'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extension 'ignore_ament_install'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extensions ['colcon_pkg']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extension 'colcon_pkg'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extensions ['colcon_meta']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extension 'colcon_meta'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extensions ['ros']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/xacro_macro_description) by extension 'ros'
+[0.427s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xacro_macro_description' with type 'ros.ament_python' and name 'xacro_macro_description'
+[0.427s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.427s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.427s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.427s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.427s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.469s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/bino/rviz2_ws/install
+[0.471s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 477 installed packages in /opt/ros/humble
+[0.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_args' from command line to 'None'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_target' from command line to 'None'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.543s] Level 5:colcon.colcon_core.verb:set package 'rover_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.543s] DEBUG:colcon.colcon_core.verb:Building package 'rover_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/rviz2_ws/build/rover_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/rviz2_ws/install/rover_description', 'merge_install': False, 'path': '/home/bino/rviz2_ws/src/rover_description', 'symlink_install': False, 'test_result_base': None}
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_args' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_target' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'urdfbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.544s] DEBUG:colcon.colcon_core.verb:Building package 'urdfbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/rviz2_ws/build/urdfbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/rviz2_ws/install/urdfbot_description', 'merge_install': False, 'path': '/home/bino/rviz2_ws/src/urdfbot_description', 'symlink_install': False, 'test_result_base': None}
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_args' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_target' from command line to 'None'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.544s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.545s] DEBUG:colcon.colcon_core.verb:Building package 'xacro_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/rviz2_ws/build/xacro_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/rviz2_ws/install/xacro_description', 'merge_install': False, 'path': '/home/bino/rviz2_ws/src/xacro_description', 'symlink_install': False, 'test_result_base': None}
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_target' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.545s] Level 5:colcon.colcon_core.verb:set package 'xacro_macro_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.545s] DEBUG:colcon.colcon_core.verb:Building package 'xacro_macro_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bino/rviz2_ws/build/xacro_macro_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bino/rviz2_ws/install/xacro_macro_description', 'merge_install': False, 'path': '/home/bino/rviz2_ws/src/xacro_macro_description', 'symlink_install': False, 'test_result_base': None}
+[0.545s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.547s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.547s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/rviz2_ws/src/rover_description' with build type 'ament_python'
+[0.547s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_description', 'ament_prefix_path')
+[0.550s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/ament_prefix_path.ps1'
+[0.552s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/ament_prefix_path.dsv'
+[0.552s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/ament_prefix_path.sh'
+[0.554s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.554s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.561s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/rviz2_ws/src/urdfbot_description' with build type 'ament_python'
+[0.561s] Level 1:colcon.colcon_core.shell:create_environment_hook('urdfbot_description', 'ament_prefix_path')
+[0.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/ament_prefix_path.ps1'
+[0.564s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/ament_prefix_path.dsv'
+[0.565s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/ament_prefix_path.sh'
+[0.566s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.566s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.042s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/rviz2_ws/src/rover_description'
+[1.042s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.042s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.520s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/rviz2_ws/src/urdfbot_description'
+[1.520s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.521s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/rviz2_ws/src/urdfbot_description': PYTHONPATH=/home/bino/rviz2_ws/build/urdfbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/urdfbot_description build --build-base /home/bino/rviz2_ws/build/urdfbot_description/build install --record /home/bino/rviz2_ws/build/urdfbot_description/install.log --single-version-externally-managed install_data
+[2.465s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/rviz2_ws/src/rover_description': PYTHONPATH=/home/bino/rviz2_ws/build/rover_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_description build --build-base /home/bino/rviz2_ws/build/rover_description/build install --record /home/bino/rviz2_ws/build/rover_description/install.log --single-version-externally-managed install_data
+[3.273s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/rviz2_ws/src/urdfbot_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/urdfbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/urdfbot_description build --build-base /home/bino/rviz2_ws/build/urdfbot_description/build install --record /home/bino/rviz2_ws/build/urdfbot_description/install.log --single-version-externally-managed install_data
+[3.278s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description' for CMake module files
+[3.279s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description' for CMake config files
+[3.281s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description/lib'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description/bin'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description/lib/pkgconfig/urdfbot_description.pc'
+[3.283s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages'
+[3.284s] Level 1:colcon.colcon_core.shell:create_environment_hook('urdfbot_description', 'pythonpath')
+[3.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/pythonpath.ps1'
+[3.286s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/pythonpath.dsv'
+[3.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/hook/pythonpath.sh'
+[3.289s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/urdfbot_description/bin'
+[3.289s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(urdfbot_description)
+[3.290s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/package.ps1'
+[3.295s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/package.dsv'
+[3.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/package.sh'
+[3.300s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/package.bash'
+[3.302s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/urdfbot_description/share/urdfbot_description/package.zsh'
+[3.303s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/rviz2_ws/install/urdfbot_description/share/colcon-core/packages/urdfbot_description)
+[3.305s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/rviz2_ws/src/xacro_description' with build type 'ament_python'
+[3.306s] Level 1:colcon.colcon_core.shell:create_environment_hook('xacro_description', 'ament_prefix_path')
+[3.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/ament_prefix_path.ps1'
+[3.308s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/ament_prefix_path.dsv'
+[3.309s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/ament_prefix_path.sh'
+[3.311s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.312s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.322s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description' for CMake module files
+[3.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/rviz2_ws/src/rover_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/rover_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_description build --build-base /home/bino/rviz2_ws/build/rover_description/build install --record /home/bino/rviz2_ws/build/rover_description/install.log --single-version-externally-managed install_data
+[3.325s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description' for CMake config files
+[3.326s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description/lib'
+[3.326s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description/bin'
+[3.326s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description/lib/pkgconfig/rover_description.pc'
+[3.327s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages'
+[3.327s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_description', 'pythonpath')
+[3.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/pythonpath.ps1'
+[3.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/pythonpath.dsv'
+[3.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/rover_description/share/rover_description/hook/pythonpath.sh'
+[3.331s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/rover_description/bin'
+[3.331s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rover_description)
+[3.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/rover_description/share/rover_description/package.ps1'
+[3.333s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/rviz2_ws/install/rover_description/share/rover_description/package.dsv'
+[3.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/rover_description/share/rover_description/package.sh'
+[3.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/rover_description/share/rover_description/package.bash'
+[3.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/rover_description/share/rover_description/package.zsh'
+[3.337s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/rviz2_ws/install/rover_description/share/colcon-core/packages/rover_description)
+[3.338s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bino/rviz2_ws/src/xacro_macro_description' with build type 'ament_python'
+[3.338s] Level 1:colcon.colcon_core.shell:create_environment_hook('xacro_macro_description', 'ament_prefix_path')
+[3.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/ament_prefix_path.ps1'
+[3.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/ament_prefix_path.dsv'
+[3.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/ament_prefix_path.sh'
+[3.342s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.342s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.892s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/rviz2_ws/src/xacro_description'
+[3.893s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.893s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.361s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bino/rviz2_ws/src/xacro_macro_description'
+[4.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/rviz2_ws/src/xacro_macro_description': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_macro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_macro_description build --build-base /home/bino/rviz2_ws/build/xacro_macro_description/build install --record /home/bino/rviz2_ws/build/xacro_macro_description/install.log --single-version-externally-managed install_data
+[5.198s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bino/rviz2_ws/src/xacro_description': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data
+[5.823s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description' for CMake module files
+[5.824s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/rviz2_ws/src/xacro_macro_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_macro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_macro_description build --build-base /home/bino/rviz2_ws/build/xacro_macro_description/build install --record /home/bino/rviz2_ws/build/xacro_macro_description/install.log --single-version-externally-managed install_data
+[5.827s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description' for CMake config files
+[5.828s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description/lib'
+[5.828s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description/bin'
+[5.828s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description/lib/pkgconfig/xacro_macro_description.pc'
+[5.828s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description/lib/python3.10/site-packages'
+[5.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('xacro_macro_description', 'pythonpath')
+[5.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/pythonpath.ps1'
+[5.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/pythonpath.dsv'
+[5.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/hook/pythonpath.sh'
+[5.832s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_macro_description/bin'
+[5.832s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xacro_macro_description)
+[5.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/package.ps1'
+[5.833s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/package.dsv'
+[5.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/package.sh'
+[5.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/package.bash'
+[5.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_macro_description/share/xacro_macro_description/package.zsh'
+[5.837s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/rviz2_ws/install/xacro_macro_description/share/colcon-core/packages/xacro_macro_description)
+[5.907s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description' for CMake module files
+[5.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bino/rviz2_ws/src/xacro_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data
+[5.909s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description' for CMake config files
+[5.912s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description/lib'
+[5.913s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description/bin'
+[5.914s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description/lib/pkgconfig/xacro_description.pc'
+[5.915s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages'
+[5.915s] Level 1:colcon.colcon_core.shell:create_environment_hook('xacro_description', 'pythonpath')
+[5.916s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/pythonpath.ps1'
+[5.917s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/pythonpath.dsv'
+[5.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/hook/pythonpath.sh'
+[5.920s] Level 1:colcon.colcon_core.environment:checking '/home/bino/rviz2_ws/install/xacro_description/bin'
+[5.921s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xacro_description)
+[5.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/package.ps1'
+[5.923s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/package.dsv'
+[5.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/package.sh'
+[5.926s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/package.bash'
+[5.927s] INFO:colcon.colcon_core.shell:Creating package script '/home/bino/rviz2_ws/install/xacro_description/share/xacro_description/package.zsh'
+[5.928s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bino/rviz2_ws/install/xacro_description/share/colcon-core/packages/xacro_description)
+[5.930s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.931s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.931s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.931s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.957s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.957s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.958s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.002s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.003s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/rviz2_ws/install/local_setup.ps1'
+[6.005s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bino/rviz2_ws/install/_local_setup_util_ps1.py'
+[6.012s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/rviz2_ws/install/setup.ps1'
+[6.016s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/rviz2_ws/install/local_setup.sh'
+[6.017s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bino/rviz2_ws/install/_local_setup_util_sh.py'
+[6.018s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/rviz2_ws/install/setup.sh'
+[6.022s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/rviz2_ws/install/local_setup.bash'
+[6.023s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/rviz2_ws/install/setup.bash'
+[6.026s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bino/rviz2_ws/install/local_setup.zsh'
+[6.027s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bino/rviz2_ws/install/setup.zsh'

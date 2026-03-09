@@ -1,0 +1,20 @@
+[1.445s] Invoking command in '/home/bino/rviz2_ws/src/xacro_description': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data
+[2.227s] running egg_info
+[2.232s] writing ../../build/xacro_description/xacro_description.egg-info/PKG-INFO
+[2.233s] writing dependency_links to ../../build/xacro_description/xacro_description.egg-info/dependency_links.txt
+[2.236s] writing entry points to ../../build/xacro_description/xacro_description.egg-info/entry_points.txt
+[2.236s] writing requirements to ../../build/xacro_description/xacro_description.egg-info/requires.txt
+[2.237s] writing top-level names to ../../build/xacro_description/xacro_description.egg-info/top_level.txt
+[2.244s] reading manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'
+[2.246s] writing manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'
+[2.247s] running build
+[2.247s] running build_py
+[2.250s] running install
+[2.252s] running install_lib
+[2.256s] running install_data
+[2.258s] running install_egg_info
+[2.266s] removing '/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description-0.0.0-py3.10.egg-info' (and everything under it)
+[2.268s] Copying ../../build/xacro_description/xacro_description.egg-info to /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description-0.0.0-py3.10.egg-info
+[2.272s] running install_scripts
+[2.335s] writing list of installed files to '/home/bino/rviz2_ws/build/xacro_description/install.log'
+[2.443s] Invoked command in '/home/bino/rviz2_ws/src/xacro_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data

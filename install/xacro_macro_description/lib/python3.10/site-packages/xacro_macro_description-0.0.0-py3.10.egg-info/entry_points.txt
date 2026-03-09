@@ -1,0 +1,3 @@
+[console_scripts]
+obst = xacro_macro_description.lidar_obstacle_detector:main
+

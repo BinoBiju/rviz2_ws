@@ -1,0 +1,33 @@
+[1.734s] Invoking command in '/home/bino/rviz2_ws/src/xacro_description': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data
+[2.454s] running egg_info
+[2.458s] creating ../../build/xacro_description/xacro_description.egg-info
+[2.463s] writing ../../build/xacro_description/xacro_description.egg-info/PKG-INFO
+[2.463s] writing dependency_links to ../../build/xacro_description/xacro_description.egg-info/dependency_links.txt
+[2.463s] writing entry points to ../../build/xacro_description/xacro_description.egg-info/entry_points.txt
+[2.470s] writing requirements to ../../build/xacro_description/xacro_description.egg-info/requires.txt
+[2.471s] writing top-level names to ../../build/xacro_description/xacro_description.egg-info/top_level.txt
+[2.471s] writing manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'
+[2.479s] reading manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'
+[2.486s] writing manifest file '../../build/xacro_description/xacro_description.egg-info/SOURCES.txt'
+[2.487s] running build
+[2.487s] running build_py
+[2.489s] creating /home/bino/rviz2_ws/build/xacro_description/build
+[2.489s] creating /home/bino/rviz2_ws/build/xacro_description/build/lib
+[2.489s] creating /home/bino/rviz2_ws/build/xacro_description/build/lib/xacro_description
+[2.489s] copying xacro_description/__init__.py -> /home/bino/rviz2_ws/build/xacro_description/build/lib/xacro_description
+[2.490s] running install
+[2.492s] running install_lib
+[2.493s] creating /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description
+[2.495s] copying /home/bino/rviz2_ws/build/xacro_description/build/lib/xacro_description/__init__.py -> /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description
+[2.496s] byte-compiling /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description/__init__.py to __init__.cpython-310.pyc
+[2.496s] running install_data
+[2.497s] creating /home/bino/rviz2_ws/install/xacro_description/share/ament_index
+[2.498s] creating /home/bino/rviz2_ws/install/xacro_description/share/ament_index/resource_index
+[2.499s] creating /home/bino/rviz2_ws/install/xacro_description/share/ament_index/resource_index/packages
+[2.499s] copying resource/xacro_description -> /home/bino/rviz2_ws/install/xacro_description/share/ament_index/resource_index/packages
+[2.499s] copying package.xml -> /home/bino/rviz2_ws/install/xacro_description/share/xacro_description
+[2.499s] running install_egg_info
+[2.502s] Copying ../../build/xacro_description/xacro_description.egg-info to /home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages/xacro_description-0.0.0-py3.10.egg-info
+[2.503s] running install_scripts
+[2.539s] writing list of installed files to '/home/bino/rviz2_ws/build/xacro_description/install.log'
+[2.648s] Invoked command in '/home/bino/rviz2_ws/src/xacro_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/xacro_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/xacro_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/xacro_description build --build-base /home/bino/rviz2_ws/build/xacro_description/build install --record /home/bino/rviz2_ws/build/xacro_description/install.log --single-version-externally-managed install_data

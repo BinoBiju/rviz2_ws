@@ -1,0 +1,20 @@
+[3.644s] Invoking command in '/home/bino/rviz2_ws/src/rover_description': PYTHONPATH=/home/bino/rviz2_ws/build/rover_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_description build --build-base /home/bino/rviz2_ws/build/rover_description/build install --record /home/bino/rviz2_ws/build/rover_description/install.log --single-version-externally-managed install_data
+[4.878s] running egg_info
+[4.893s] writing ../../build/rover_description/rover_description.egg-info/PKG-INFO
+[4.893s] writing dependency_links to ../../build/rover_description/rover_description.egg-info/dependency_links.txt
+[4.894s] writing entry points to ../../build/rover_description/rover_description.egg-info/entry_points.txt
+[4.894s] writing requirements to ../../build/rover_description/rover_description.egg-info/requires.txt
+[4.894s] writing top-level names to ../../build/rover_description/rover_description.egg-info/top_level.txt
+[4.915s] reading manifest file '../../build/rover_description/rover_description.egg-info/SOURCES.txt'
+[4.916s] writing manifest file '../../build/rover_description/rover_description.egg-info/SOURCES.txt'
+[4.916s] running build
+[4.916s] running build_py
+[4.916s] running install
+[4.916s] running install_lib
+[4.944s] running install_data
+[4.944s] running install_egg_info
+[4.979s] removing '/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages/rover_description-0.0.0-py3.10.egg-info' (and everything under it)
+[4.980s] Copying ../../build/rover_description/rover_description.egg-info to /home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages/rover_description-0.0.0-py3.10.egg-info
+[4.984s] running install_scripts
+[5.097s] writing list of installed files to '/home/bino/rviz2_ws/build/rover_description/install.log'
+[5.749s] Invoked command in '/home/bino/rviz2_ws/src/rover_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/rover_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/rover_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_description build --build-base /home/bino/rviz2_ws/build/rover_description/build install --record /home/bino/rviz2_ws/build/rover_description/install.log --single-version-externally-managed install_data

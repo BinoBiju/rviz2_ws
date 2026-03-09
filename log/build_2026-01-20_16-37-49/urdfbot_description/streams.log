@@ -1,0 +1,20 @@
+[1.979s] Invoking command in '/home/bino/rviz2_ws/src/urdfbot_description': PYTHONPATH=/home/bino/rviz2_ws/build/urdfbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/urdfbot_description build --build-base /home/bino/rviz2_ws/build/urdfbot_description/build install --record /home/bino/rviz2_ws/build/urdfbot_description/install.log --single-version-externally-managed install_data
+[2.530s] running egg_info
+[2.530s] writing ../../build/urdfbot_description/urdfbot_description.egg-info/PKG-INFO
+[2.530s] writing dependency_links to ../../build/urdfbot_description/urdfbot_description.egg-info/dependency_links.txt
+[2.536s] writing entry points to ../../build/urdfbot_description/urdfbot_description.egg-info/entry_points.txt
+[2.537s] writing requirements to ../../build/urdfbot_description/urdfbot_description.egg-info/requires.txt
+[2.537s] writing top-level names to ../../build/urdfbot_description/urdfbot_description.egg-info/top_level.txt
+[2.541s] reading manifest file '../../build/urdfbot_description/urdfbot_description.egg-info/SOURCES.txt'
+[2.545s] writing manifest file '../../build/urdfbot_description/urdfbot_description.egg-info/SOURCES.txt'
+[2.546s] running build
+[2.546s] running build_py
+[2.546s] running install
+[2.546s] running install_lib
+[2.551s] running install_data
+[2.551s] running install_egg_info
+[2.570s] removing '/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages/urdfbot_description-0.0.0-py3.10.egg-info' (and everything under it)
+[2.572s] Copying ../../build/urdfbot_description/urdfbot_description.egg-info to /home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages/urdfbot_description-0.0.0-py3.10.egg-info
+[2.572s] running install_scripts
+[2.622s] writing list of installed files to '/home/bino/rviz2_ws/build/urdfbot_description/install.log'
+[3.217s] Invoked command in '/home/bino/rviz2_ws/src/urdfbot_description' returned '0': PYTHONPATH=/home/bino/rviz2_ws/build/urdfbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bino/rviz2_ws/install/urdfbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/urdfbot_description build --build-base /home/bino/rviz2_ws/build/urdfbot_description/build install --record /home/bino/rviz2_ws/build/urdfbot_description/install.log --single-version-externally-managed install_data
